@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>杭州出发 · 深圳香港澳门 5人自驾攻略（2026.12.31–2027.1.3，1/3 20:00 前回杭州）</title>
+<title>杭州出发 · 深圳香港澳门 5人自驾攻略（2026.12.31–2027.1.3，1/3 24:00 前回杭州）</title>
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <style>
@@ -476,7 +476,8 @@
     .day-card{break-inside:avoid;page-break-inside:avoid}
     .card{padding:4mm 5mm;break-inside:auto}
     .prep-grid{display:block}
-    .prep-card{padding:4mm 4.5mm;margin-bottom:3mm}
+    .prep-card{display:block;padding:4mm 4.5mm;margin-bottom:3mm;break-inside:avoid !important;page-break-inside:avoid !important}
+    #prep .prep-card:nth-of-type(5){break-before:page;page-break-before:always}
     .prep-card .num{font-size:28pt;color:#ece5d8}
     .prep-card.wide{grid-column:auto}
     .route-flow{grid-template-columns:repeat(4,1fr);gap:3mm;break-inside:avoid}
@@ -514,13 +515,15 @@
     .check input:checked::after{left:1mm;top:.1mm;width:1.2mm;height:2.2mm;border-width:0 1.5px 1.5px 0}
     .check-text{font-size:9.2pt;line-height:1.5}
     .check-toolbar,.progress,.check-count{display:none}
-    .final{-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:6mm 7mm;break-inside:avoid}
+    .final{-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:5mm 6mm;break-inside:avoid}
     .final::after{display:none !important}
-    .final h2{font-size:17pt}
-    .final ul{grid-template-columns:1fr 1fr}
+    .final h2{font-size:16pt;line-height:1.28;margin:8px 0 6px}
+    .final p{font-size:9.2pt;line-height:1.45}
+    .final ul{grid-template-columns:1fr 1fr;margin:10px 0 0;gap:6px 18px}
+    .final li{font-size:8.8pt;line-height:1.5}
     .bullets li{break-inside:avoid}
-    .refs{font-size:7.5pt;line-height:1.36}
-    .refs li{margin:1px 0}
+    .refs{font-size:7.1pt;line-height:1.26;margin-top:5px}
+    .refs li{margin:0}
     footer.bottom{padding:3mm 0 0}
     .print-sheet{break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;padding:3mm 4mm}
     .print-sheet h3{font-size:16pt !important;margin-bottom:1mm !important}
@@ -600,17 +603,17 @@
     <rect y="610" width="1440" height="30" fill="url(#haze)"/>
   </svg>
   <div class="wrap hero-inner">
-    <span class="kicker"><i></i>2026.12.31 14:00 至 2027.01.03 20:00 前 · 5 人 · 4 名司机轮换</span>
+    <span class="kicker"><i></i>2026.12.31 14:00 至 2027.01.03 24:00 · 5 人 · 4 名司机轮换</span>
     <h1>杭州出发<br>去<em>深圳 · 香港 · 澳门</em><br>过元旦</h1>
-    <p class="lede">按“1 月 3 日 20:00 前回杭州 + 4 名司机轮换”重排的极限版：12/31 下午出发夜车到深圳，深圳蛇口连住 3 晚，澳门、香港各一日往返，1/3 清晨返程。含轮换开车节奏、船班、每日行程、住宿、天气、预算和出发清单。</p>
+    <p class="lede">按“1 月 3 日午夜 24:00 前回杭州 + 4 名司机轮换”重排的极限版：12/31 下午出发夜车到深圳，深圳蛇口连住 3 晚，澳门、香港各一日往返；1/3 上午 08:30 返程，预计 23:30–00:00 到杭州。含汇丰开户、SASA、2nd STREET、轮换开车节奏、船班、每日行程、住宿、天气、预算和出发清单。</p>
     <div class="hero-stats" aria-label="行程关键数据">
       <div class="hero-stat"><b>5 人</b><span>一辆车同行</span></div>
       <div class="hero-stat"><b>4 名</b><span>司机轮换 · 白天 2–2.5h / 夜间 1.5–2h</span></div>
       <div class="hero-stat"><b>3 晚</b><span>深圳蛇口连住</span></div>
-      <div class="hero-stat"><b>20:00</b><span>1/3 前到杭州</span></div>
+      <div class="hero-stat"><b>24:00</b><span>1/3 前到杭州</span></div>
     </div>
     <div class="hero-actions no-print">
-      <a class="btn primary" href="#prep">先看出发前 6 件事 ↓</a>
+      <a class="btn primary" href="#prep">先看出发前 7 件事 ↓</a>
       <button class="btn ghost" type="button" onclick="window.print()">打印 / 另存为 PDF</button>
     </div>
   </div>
@@ -640,8 +643,8 @@
     <div class="overview">
       <div class="ov"><small>12/31 周四</small><b>杭州 → 深圳</b><span>14:00 出发夜车<br>4 司机轮换</span></div>
       <div class="ov gold"><small>01/01 周五</small><b>澳门一日</b><span>蛇口 ↔ 氹仔<br>10:30 去 · 21:00 回</span></div>
-      <div class="ov blue"><small>01/02 周六</small><b>香港一日</b><span>蛇口 ↔ 上环<br>07:30 去 · 20:45 回</span></div>
-      <div class="ov coral"><small>01/03 周日</small><b>深圳 → 杭州</b><span>04:30 出发<br>20:00 前到杭州</span></div>
+      <div class="ov blue"><small>01/02 周六</small><b>香港一日</b><span>07:30 去 · 20:45 回<br>汇丰开户 · SASA · 2nd STREET</span></div>
+      <div class="ov coral"><small>01/03 周日</small><b>深圳 → 杭州</b><span>08:30 出发<br>24:00 前到杭州</span></div>
     </div>
   </section>
 
@@ -649,10 +652,10 @@
   <section id="prep">
     <div class="sec-head">
       <div class="sec-no">01 / 出发前</div>
-      <h2>出发前 6 件事</h2>
-      <p>先定这 6 件事，行程就稳了。重点是：签注和证件有效期、票、酒店停车、返程时间，以及现金和卡的分工。</p>
+      <h2>出发前 7 件事</h2>
+      <p>先定这 7 件事，行程就稳了。重点是：签注和证件有效期、票、酒店停车、返程时间、现金和卡，以及 1/2 早上汇丰开户的材料和预约。</p>
     </div>
-    <div class="legend-note"><span class="add">补充</span> 前面新增的建议 <span class="adj">调整</span> 按“1/3 20:00 前到杭州 + 4 名司机轮换”重排的内容</div>
+    <div class="legend-note"><span class="add">补充</span> 前面新增的建议 <span class="adj">调整</span> 按“1/3 24:00 前到杭州 + 1/2 汇丰开户 + 两处购物”重排的内容</div>
     <div class="prep-grid">
       <article class="prep-card card">
         <span class="num">01</span>
@@ -679,16 +682,17 @@
 
       <article class="prep-card card p-light">
         <span class="num">04</span>
-        <h3>1/3 20:00 前到杭州，是硬截止 <span class="adj">调整</span></h3>
-        <p>1/3（周日）<strong>04:30 从深圳蛇口上高速</strong>，预计 18:30–19:30 到杭州；最晚 05:00 必须出发。当天不安排任何景点、不睡懒觉、不等到中午才走。</p>
-        <p>4 名司机轮换：白天每 2–2.5 小时换人；<strong>23:00–05:00 夜间每 1.5–2 小时换人</strong>，副驾保持清醒，每人单次最多连续开 2.5 小时。</p>
+        <h3>1/3 晚上 12 点（24:00）前到杭州，不用 04:30 起床 <span class="adj">调整</span></h3>
+        <p>1/3（周日）<strong>08:30 从深圳蛇口上高速</strong>，预计 23:30–00:00 到杭州，表内按 23:40 排；<strong>最晚 08:50 上高速</strong>。早上可睡到 07:30，08:15 退房装车，不再摸黑出发。</p>
+        <p>4 名司机轮换：白天每 2–2.5 小时换人；<strong>去程 23:00–05:00、返程 19:00 后夜间每 1.5–2 小时换人</strong>，副驾保持清醒，每人单次最多连续开 2.5 小时。</p>
+        <div class="supp"><strong>补充：</strong>1/3 是假期最后一天，16:00 后返程车流会变大；08:30 出发比 09:00 出发多留 30 分钟缓冲。最后一段 21:40–23:40 是夜车，别因为白天开得顺就省掉轮换。</div>
         <div class="supp"><strong>补充：</strong>1/3 是元旦假期最后一天，下午高速和进城都会堵；早半小时走，比路上抢半小时安全。出发前加满油，早餐 1/2 晚上提前买好。</div>
       </article>
 
       <article class="prep-card card wide">
         <span class="num">05</span>
         <h3>住宿只换 1 个地方：深圳蛇口连住 3 晚 <span class="adj">调整</span></h3>
-        <p>3 晚都在同一家酒店：12/31 晚、1/1 晚、1/2 晚，1/3 04:10 退房。不用拖 5 个人的行李去香港、澳门换酒店，也省下港澳两晚房费。</p>
+        <p>3 晚都在同一家酒店：12/31 晚、1/1 晚、1/2 晚，1/3 08:15 退房。不用拖 5 个人的行李去香港、澳门换酒店，也省下港澳两晚房费。</p>
         <p>位置选蛇口/南山靠海一带，离蛇口邮轮中心 10–15 分钟车程，最好有 24 小时前台和停车位；5 人订 2 间双床房，或 1 间家庭房 + 1 间双床房。</p>
         <div class="supp"><strong>补充：</strong>12/31 晚这一晚一定要订：如果只订 1/1 晚，普通酒店一般 14:00 后才能入住，而我们是 1/1 凌晨 4–5 点到。务必电话/平台备注“凌晨 4–5 点到店，请保留房间”。</div>
       </article>
@@ -699,6 +703,15 @@
         <p>5 人里指定 2 人带现金：合计 500–800 元港币 + 200–300 元澳门币零钱，分开放；再指定 2 人带不同银行的 Visa/Mastercard 信用卡，另带 1 张银联卡。香港部分出租车、澳门小店仍只收现金，酒店押金优先用信用卡。</p>
         <p>支付宝/微信在港澳大部分商户可用，但别把付款全押在一部手机上；船票退款、酒店押金按原支付路径退回，留好订单截图。出发前查一下信用卡是否开了境外交易和短信提醒。</p>
       </article>
+
+      <article class="prep-card card wide">
+        <span class="num">07</span>
+        <h3>汇丰开户：1/2 早上第一件事，先预约再出发 <span class="add">补充</span></h3>
+        <p>1/2（周六）09:00 到<strong>汇丰上环分行</strong>（上环德辅道中 293–301 号粤海投资大厦地下 A 铺；周六 09:00–13:00，周日休息），从港澳码头步行约 8–10 分钟。优先用 <strong>HSBC HK App</strong> 开 HSBC One；App 办不成或银行要求核验，再进分行。1/3 是周日，汇丰不开门，不能拖到第二天。</p>
+        <p>要开户的人带齐：<strong>港澳通行证、内地身份证、开户当天的出入境记录 PDF</strong>（国家移民管理局小程序/微信/支付宝下载，日期必须是 1/2 当天）、能收香港短信的内地手机号（提前开漫游）、绑定同手机号的内地银行储蓄卡、内地住址、公司名称/地址/职业/收入/资金来源。分行可能另问税务居民身份或地址证明，以银行当日要求为准。</p>
+        <div class="supp"><strong>费用和人数：</strong>2026-01-01 起，非香港身份证持有人新开 HSBC One，过去连续 3 个月平均“全面理财总值”须达 <strong>HK$10,000</strong>，否则之后每月收 <strong>HK$100 低额结存服务费</strong>；指定新客户开户后首 6 个月转账/提现限额较低。HK$10,000 是账户留存/理财总值，不是开户手续费，不计入旅行消费，但会占用资金；不想放这笔钱，6 个月月费约 HK$600。每人单独申请、不能代办；5 人都办至少预留 2–3 小时，很可能要放弃太平山，建议先定到底几个人办。</div>
+        <div class="soft"><strong>提醒：</strong>当场一般拿不到实体卡；开户后申请的 Mastercard 借记卡/银联 ATM 卡约 4–6 个工作日寄出，先记好网上理财账号并问清寄送/激活方式。提前打汇丰客服或到官网预约上环分行，说明“内地客户开 HSBC One”。<a class="sup" href="#ref-27">[27]</a><a class="sup" href="#ref-29">[29]</a><a class="sup" href="#ref-30">[30]</a></div>
+      </article>
     </div>
   </section>
 
@@ -706,7 +719,7 @@
   <section id="drive">
     <div class="sec-head">
       <div class="sec-no">02 / 自驾</div>
-      <h2>夜车去，清晨回</h2>
+      <h2>夜车去，晚上回</h2>
       <p>杭州 ↔ 深圳约 1,240–1,330 km，导航纯驾驶 13–15 小时；4 名司机轮换，不疲劳驾驶。</p>
     </div>
 
@@ -754,43 +767,43 @@
 
     <div class="card" style="margin-top:14px">
       <div class="route-top">
-        <span class="chip coral">返程 1/3 04:30</span>
-        <span class="chip">含停靠约 14–15 小时</span>
-        <span class="chip gold">20:00 前到杭州</span>
-        <span class="chip blue">最晚 05:00 上高速</span>
+        <span class="chip coral">返程 1/3 08:30</span>
+        <span class="chip">含停靠约 15 小时 10 分</span>
+        <span class="chip gold">24:00 前到杭州</span>
+        <span class="chip blue">最晚 08:50 上高速</span>
       </div>
       <div class="route-flow three">
-        <div class="stop"><div class="dot">🚗</div><div class="stop-card"><span class="t">01/03 04:30</span><strong>深圳蛇口</strong><p>04:10 退房装车，04:30 准时上高速。</p></div></div>
-        <div class="stop"><div class="dot">🍚</div><div class="stop-card"><span class="t">12:25–12:45</span><strong>鹰潭 / 抚州</strong><p>服务区午饭 20 分钟，换司机，不拖到 13:00。</p></div></div>
-        <div class="stop"><div class="dot">🏠</div><div class="stop-card"><span class="t">18:30–19:30</span><strong>杭州</strong><p>到小区/集合点，群里报平安。</p></div></div>
+        <div class="stop"><div class="dot">🚗</div><div class="stop-card"><span class="t">01/03 08:30</span><strong>深圳蛇口</strong><p>08:15 退房装车，08:30 准时上高速。</p></div></div>
+        <div class="stop"><div class="dot">🍚</div><div class="stop-card"><span class="t">13:45–14:05</span><strong>瑞金 / 会昌</strong><p>服务区午饭 + 加油 20 分钟，换司机，不拖到 14:15。</p></div></div>
+        <div class="stop"><div class="dot">🏠</div><div class="stop-card"><span class="t">23:30–00:00</span><strong>杭州</strong><p>表内按 23:40 排；到小区/集合点，群里报平安。</p></div></div>
       </div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>时间</th><th>动作</th><th>司机安排</th><th>控制要点</th></tr></thead>
           <tbody>
-            <tr><td>04:10</td><td>退房、装车</td><td>第 1 位司机上车</td><td>前一晚把行李装好，房卡放前台</td></tr>
-            <tr><td>04:30</td><td>深圳蛇口上高速</td><td>第 1 位</td><td>最晚 05:00，不能再晚</td></tr>
-            <tr><td>07:00</td><td>惠州 / 河源服务区早餐</td><td>换第 2 位</td><td>15 分钟，吃完就走</td></tr>
-            <tr><td>09:45</td><td>瑞金 / 会昌服务区加油、上洗手间</td><td>换第 3 位</td><td>10–15 分钟</td></tr>
-            <tr><td>12:25</td><td>鹰潭 / 抚州服务区午饭</td><td>换第 4 位</td><td>20 分钟，不点慢菜</td></tr>
-            <tr><td>15:05</td><td>上饶 / 衢州服务区短休</td><td>换第 1 位</td><td>10 分钟</td></tr>
-            <tr><td>17:20</td><td>金华 / 杭州段服务区短休</td><td>换第 2 位</td><td>10 分钟，准备最后一段</td></tr>
-            <tr><td>18:30–19:30</td><td>到杭州</td><td>第 2 位接最后一段</td><td>距 20:00 留 30–90 分钟余量</td></tr>
+            <tr><td>08:15</td><td>退房、装车</td><td>第 1 位司机上车</td><td>前一晚把行李装好，房卡放前台</td></tr>
+            <tr><td>08:30</td><td>深圳蛇口上高速</td><td>第 1 位</td><td>最晚 08:50，不能再晚</td></tr>
+            <tr><td>11:00–11:15</td><td>惠州 / 河源服务区短休</td><td>换第 2 位</td><td>15 分钟，早午饭/上厕所，吃完就走</td></tr>
+            <tr><td>13:45–14:05</td><td>瑞金 / 会昌服务区午饭 + 加油</td><td>换第 3 位</td><td>20 分钟，不点慢菜</td></tr>
+            <tr><td>16:35–16:45</td><td>鹰潭 / 抚州服务区短休</td><td>换第 4 位</td><td>10 分钟</td></tr>
+            <tr><td>19:05–19:25</td><td>上饶 / 衢州服务区晚饭</td><td>换第 1 位</td><td>20 分钟，天黑后按夜间轮换</td></tr>
+            <tr><td>21:30–21:40</td><td>金华 / 杭州段服务区短休</td><td>换第 2 位</td><td>10 分钟，准备最后一段夜车</td></tr>
+            <tr><td>23:30–00:00</td><td>到杭州</td><td>第 2 位接最后一段</td><td>表内按 23:40；最晚不超过 00:00</td></tr>
           </tbody>
         </table>
       </div>
       <ul class="bullets">
-        <li><strong>返程是硬任务：</strong>1/3 不安排任何景点，<strong>04:30 准时走，最晚 05:00</strong>。比原计划早 30 分钟，给 20:00 前留 30–90 分钟缓冲；14:00 后高速和进城都会堵。</li>
-        <li><strong>4 名司机继续轮换：</strong>04:30–07:00、07:15–09:45、09:55–12:25、12:45–15:05、15:15–17:20、17:30–19:30；每次换人只停 10–20 分钟。</li>
-        <li><strong>吃喝提前买：</strong>1/2 晚上买好早餐、水、面包、水果；1/3 服务区只补热水和上厕所，不在餐厅排队。</li>
+        <li><strong>返程按 08:30 走：</strong>1/3 不安排任何景点，<strong>08:30 准时上高速，最晚 08:50</strong>。08:30 到 23:40 约 15 小时 10 分；再晚到 09:00 就会接近 00:10，超过 24:00。</li>
+        <li><strong>4 名司机继续轮换：</strong>08:30–11:00、11:15–13:45、14:05–16:35、16:45–19:05、19:25–21:30、21:40–23:40；最后两段是夜间，按 1.5–2 小时换人，每人单次最多开 2.5 小时。</li>
+        <li><strong>吃喝提前买：</strong>1/2 晚上买好早餐、水、面包、水果；1/3 早上酒店吃或路上吃，服务区只补热水、上厕所和正餐，不在餐厅排队。</li>
         <li><span class="add">补充</span> <strong>车辆准备：</strong>1/2 晚上加满油、看胎压和玻璃水；ETC 余额充足；行车记录仪和充电线都插好。</li>
-        <li><span class="add">补充</span> <strong>封路/拥堵备用：</strong>1/3 早间若遇大雾封路或严重拥堵，服从交警放行，就近服务区休息，不抢行；预留的 1 小时只用于临时停靠，不用于睡懒觉。</li>
-        <li><span class="add">补充</span> <strong>报备：</strong>把“1/3 04:30 出发，预计 18:30–19:30 到”发到家人群；每 2–3 小时报一次位置。</li>
+        <li><span class="add">补充</span> <strong>堵车预案：</strong>1/3 下午 16:00–21:00 是假期返程高峰，浙江段和进城可能堵；预留的 1 小时只用于临时停靠和堵车，不用于睡懒觉。困了进服务区，不疲劳驾驶。</li>
+        <li><span class="add">补充</span> <strong>报备：</strong>把“1/3 08:30 出发，预计 23:30–00:00 到杭州”发到家人群；每 2–3 小时报一次位置。</li>
       </ul>
     </div>
 
     <div class="card" style="margin-top:14px;border-style:dashed;background:#fbf7ee">
-      <p class="small" style="margin:0"><span class="adj">调整</span> <strong>为什么改成夜车：</strong>原计划 12/31 住赣州、1/5 从澳门回深圳、1/6 到杭州，和“1/3 20:00 前到杭州”冲突。现在把 12/31 的 14 小时车程一次开完，1/1 凌晨到深圳；返程 1/3 04:30 出发，把白天全部留给澳门和香港。代价是睡眠紧，4 名司机必须按表轮换。</p>
+      <p class="small" style="margin:0"><span class="adj">调整</span> <strong>为什么改成夜车去、白天返程：</strong>原计划 12/31 住赣州、1/5 从澳门回深圳、1/6 到杭州，和“1/3 回杭州”冲突。现在把 12/31 的 14 小时车程一次开完，1/1 凌晨到深圳；返程改为 1/3 08:30 出发，预计 23:30–00:00 到杭州，不用 04:30 起床，但最后 2 小时是夜车，4 名司机必须按表轮换。</p>
     </div>
   </section>
 
@@ -825,39 +838,53 @@
     <article class="day-card blue">
       <div class="day-date"><span class="dow">01/02</span><b>周六</b><span class="place">香港</span></div>
       <div class="day-body">
-        <div class="day-top"><h3>香港一日：蛇口 ↔ 上环</h3><span class="stay">住 深圳蛇口</span></div>
+        <div class="day-top"><h3>香港一日：开户 + 太平山（可选） + SASA + 2nd STREET</h3><span class="stay">住 深圳蛇口</span></div>
         <ol class="timeline">
           <li><span class="t">06:10</span><div><p>酒店出发，<strong>06:30 前到蛇口邮轮中心</strong>；提前 60 分钟到，船不等人。</p></div></li>
           <li><span class="t">07:30–08:20</span><div><p>蛇口 → 香港上环（港澳码头），航程约 50 分钟。<a class="sup" href="#ref-11">[11]</a></p></div></li>
-          <li><span class="t">08:30–09:00</span><div><p>上环/中环吃早饭（快吃；半山扶梯、中环街市放到午饭前后顺路看）。</p></div></li>
-          <li><span class="t">09:00–12:00</span><div><p>太平山：优先坐 15 路巴士（约 40–55 分钟）或小巴 1 号（约 25–35 分钟）上山，山顶留 40–60 分钟；缆车提前买票，但预约不代表优先登车，节假日可能排 60–90 分钟，排队超过 30 分钟就改巴士。</p></div></li>
-          <li><span class="t">12:00–13:15</span><div><p>中环午饭，尽量选不用排长队的茶餐厅或商场餐厅；早到可顺路看中环街市。</p></div></li>
-          <li><span class="t">13:30–15:00</span><div><p>中环坐天星小轮到尖沙咀；星光大道、维港、海港城。</p></div></li>
-          <li><span class="t">15:00–17:45</span><div><p>尖沙咀 → 旺角/油麻地：逛街、买药妆、看街景。</p></div></li>
-          <li><span class="t">17:45–18:15</span><div><p>坐港铁回上环/中环（约 15–20 分钟）；周六晚高峰别打车。</p></div></li>
-          <li><span class="t">18:15–19:15</span><div><p>上环附近吃晚饭，不排长队；19:15 往港澳码头走。</p></div></li>
-          <li><span class="t">19:45–20:45</span><div><p><strong>19:45 前到上环港澳码头</strong>（提前 60 分钟）；20:45 开船。</p></div></li>
+          <li><span class="t">08:20–08:50</span><div><p>上环/中环快速早饭；等船时就下载好 <strong>HSBC HK App</strong>，并在国家移民管理局小程序生成当天的出入境记录 PDF。</p></div></li>
+          <li><span class="t">09:00–10:30</span><div><p><strong>汇丰上环分行开户</strong>（上环德辅道中 293–301 号粤海投资大厦地下 A 铺；从码头步行约 8–10 分钟）。优先 App 开 HSBC One，办不成或需核验再进分行；要开户的人带齐通行证、身份证、出入境记录 PDF、内地银行卡和能收短信的手机号。5 人都办至少预留 2–3 小时。</p></div></li>
+          <li><span class="t">10:30–13:00</span><div><p><strong>太平山（可选）：</strong>只有汇丰 10:15 前办完才去；中环坐 15 路巴士或小巴 1 号上下山，山顶留 30–40 分钟，不排缆车。10:30 还没从银行出来就砍掉太平山，直接午饭。</p></div></li>
+          <li><span class="t">13:00–13:45</span><div><p>中环午饭，选不用排长队的茶餐厅或商场餐厅；13:45 往天星码头走。</p></div></li>
+          <li><span class="t">13:45–14:35</span><div><p>中环坐天星小轮到尖沙咀；星光大道、维港拍照 30–40 分钟。</p></div></li>
+          <li><span class="t">14:35–15:20</span><div><p><strong>SASA 尖沙咀星光行店</strong>：下船即到（梳士巴利道 3 号星光行地下 G03-04 及 G15 铺；10:00–22:30）。照着清单拿护肤品/彩妆/香水，约 40 分钟，别从头逛到尾。</p></div></li>
+          <li><span class="t">15:20–15:45</span><div><p>港铁尖沙咀 → 旺角（约 5 分钟），步行到 MOKO 新世纪广场（约 8–10 分钟）。</p></div></li>
+          <li><span class="t">15:45–17:45</span><div><p><strong>2nd STREET MOKO 店</strong>：旺角太子道西 193 号 MOKO 新世纪广场 MTR 层 M09（11:00–22:00）。淘二手名牌包/古着，重点看 Longchamp 等手袋；库存和成色看运气，现场验货。</p></div></li>
+          <li><span class="t">17:45–18:40</span><div><p>旺角晚饭（MOKO 内或朗豪坊/亚皆老街），快吃，不排长队。</p></div></li>
+          <li><span class="t">18:40–19:15</span><div><p>港铁旺角 → 中环 → 上环，步行到港澳码头（全程约 30–35 分钟）；周六晚高峰别打车。</p></div></li>
+          <li><span class="t">19:15–20:45</span><div><p><strong>19:45 前到上环港澳码头</strong>（提前 60 分钟）；20:45 开船。19:15 到码头后先上厕所/补水，别跑远。</p></div></li>
           <li><span class="t">20:45–21:35</span><div><p>上环 → 蛇口，航程约 50 分钟；22:15 前回酒店。<a class="sup" href="#ref-11">[11]</a></p></div></li>
         </ol>
-        <div class="supp"><strong>补充：</strong>回程 20:45 是参考末班，务必提前买好返程票并 <strong>19:45 前到码头</strong>（开船前 10 分钟关闸）；如果停航或没票，改走地铁：上环坐港岛线到金钟，换东铁线。晚回优先到罗湖（口岸 24:00 关）：过关后从罗湖站坐 1 号线到世界之窗，换 2 号线到蛇口港；若走落马洲/福田口岸（22:30 关）：过关后坐 4 号线到市民中心，换 2 号线到蛇口港。东铁末班车以 MTR Mobile 为准，详见下方备用方案。香港地铁里不吃东西、公共场所不吸烟；八达通每人一张或手机开通。</div>
+        <div class="supp"><strong>补充：</strong>1/2 的硬优先级是 <strong>20:45 船 &gt; 汇丰开户 &gt; SASA / 2nd STREET &gt; 太平山</strong>。只要银行超时，先砍太平山；购物再超时，砍 2nd STREET 的停留时间，不能误船。回程 20:45 是参考末班，务必提前买好返程票并 <strong>19:45 前到码头</strong>（开船前 10 分钟关闸）；如果停航或没票，改走地铁：上环坐港岛线到金钟，换东铁线。晚回优先到罗湖（口岸 24:00 关）：过关后从罗湖站坐 1 号线到世界之窗，换 2 号线到蛇口港；若走落马洲/福田口岸（22:30 关）：过关后坐 4 号线到市民中心，换 2 号线到蛇口港。东铁末班车以 MTR Mobile 为准，详见下方备用方案。香港地铁里不吃东西、公共场所不吸烟；八达通每人一张或手机开通。</div>
       </div>
     </article>
+
+    <div class="card" style="margin-top:14px;border-style:dashed;background:#fbf7ee">
+      <h3 style="margin:0 0 10px;font-family:'Noto Serif SC',serif;font-size:20px">1/2 香港三件事：汇丰开户 + SASA + 2nd STREET <span class="add">补充</span></h3>
+      <ul class="bullets" style="margin:0">
+        <li><strong>汇丰开户（09:00，上环分行）：</strong>上环德辅道中 293–301 号粤海投资大厦地下 A 铺；周六 09:00–13:00，周日休息。提前预约并说明“内地客户开 HSBC One”；优先 HSBC HK App（18–75 岁、持往来港澳通行证、身处香港、未持有汇丰理财/投资账户或信用卡）。带通行证、内地身份证、当天出入境记录 PDF、能收香港短信的内地手机号（开漫游）、绑定同手机号的内地银行卡、内地住址、公司名称/地址/职业/收入/资金来源。每人单独申请，5 人都办至少 2–3 小时；当场一般拿不到实体卡，借记卡约 4–6 个工作日寄出。费用见“出发前 07”卡片：非香港身份证新开 HSBC One，连续 3 个月平均全面理财总值不足 HK$10,000，之后每月收 HK$100；这是账户留存要求，不是手续费，不计入旅行预算。<a class="sup" href="#ref-27">[27]</a><a class="sup" href="#ref-29">[29]</a><a class="sup" href="#ref-30">[30]</a></li>
+        <li><strong>SASA 尖沙咀星光行店（14:35–15:20）：</strong>尖沙咀梳士巴利道 3 号星光行地下 G03-04 及 G15 铺；10:00–22:30。天星小轮下船就是，顺路。笔记图里有 Laura Mercier、Givenchy、Kiehl's、Lancôme、NARS、YSL 等货架，具体品牌、折扣和库存以门店当天为准；先列清单，40 分钟够拿常买的护肤品/面膜/防晒。<a class="sup" href="#ref-31">[31]</a></li>
+        <li><strong>2nd STREET MOKO 店（15:45–17:45）：</strong>旺角太子道西 193 号 MOKO 新世纪广场 MTR 层 M09；11:00–22:00。二手古着/手袋/名牌包，笔记作者在铜锣湾店约 HK$500 买到 Longchamp 长柄大号蓝色，但二手成色、价格、库存每店不同，不能保证同款；现场检查拉链、内衬、四角、五金和真假，问清退换（二手通常不退不换）。想按作者那家店去：铜锣湾皇室堡店（11:00–22:00）；想少走路：尖沙咀 The ONE 店（弥敦道 100 号，11:00–22:00）。<a class="sup" href="#ref-32">[32]</a></li>
+        <li><strong>购物预算另算：</strong>SASA、2nd STREET 属个人消费，建议各自设上限；不要把汇丰的 HK$10,000 账户留存算进 13,100–17,000 的团队旅行预算。</li>
+      </ul>
+    </div>
 
     <article class="day-card coral">
       <div class="day-date"><span class="dow">01/03</span><b>周日</b><span class="place">返程</span></div>
       <div class="day-body">
-        <div class="day-top"><h3>深圳 → 杭州：04:30 准时出发</h3><span class="stay">20:00 前到杭州</span></div>
+        <div class="day-top"><h3>深圳 → 杭州：08:30 出发，24:00 前到</h3><span class="stay">约 23:40 到杭州</span></div>
         <ol class="timeline">
-          <li><span class="t">04:10</span><div><p>退房、装车；1/2 晚上把行李和早餐先准备好。</p></div></li>
-          <li><span class="t">04:30</span><div><p>深圳蛇口上高速，<strong>最晚 05:00</strong>；导航设杭州家/集合点。</p></div></li>
-          <li><span class="t">07:00</span><div><p>惠州 / 河源服务区早饭 15 分钟，换第 2 位司机。</p></div></li>
-          <li><span class="t">09:45</span><div><p>瑞金 / 会昌服务区加油、上洗手间 10–15 分钟，换第 3 位司机。</p></div></li>
-          <li><span class="t">12:25</span><div><p>鹰潭 / 抚州服务区午饭 20 分钟，换第 4 位司机。</p></div></li>
-          <li><span class="t">15:05</span><div><p>上饶 / 衢州服务区短休 10 分钟，换第 1 位司机。</p></div></li>
-          <li><span class="t">17:20</span><div><p>金华 / 杭州段服务区短休 10 分钟，换第 2 位司机，准备最后一段。</p></div></li>
-          <li><span class="t">18:30–19:30</span><div><p>到杭州，群里报平安；遇到堵车也不晚于 20:00。</p></div></li>
+          <li><span class="t">07:30–08:10</span><div><p>起床、早饭（1/2 晚买好或酒店吃）；行李前一晚收好。</p></div></li>
+          <li><span class="t">08:15</span><div><p>退房、装车；房卡放前台，车辆加满油。</p></div></li>
+          <li><span class="t">08:30</span><div><p>深圳蛇口上高速，<strong>最晚 08:50</strong>；导航设杭州家/集合点。</p></div></li>
+          <li><span class="t">11:00–11:15</span><div><p>惠州 / 河源服务区短休 15 分钟，早午饭/上厕所，换第 2 位司机。</p></div></li>
+          <li><span class="t">13:45–14:05</span><div><p>瑞金 / 会昌服务区午饭 + 加油 20 分钟，换第 3 位司机。</p></div></li>
+          <li><span class="t">16:35–16:45</span><div><p>鹰潭 / 抚州服务区短休 10 分钟，换第 4 位司机。</p></div></li>
+          <li><span class="t">19:05–19:25</span><div><p>上饶 / 衢州服务区晚饭 20 分钟，换第 1 位司机；天黑后按夜间轮换。</p></div></li>
+          <li><span class="t">21:30–21:40</span><div><p>金华 / 杭州段服务区短休 10 分钟，换第 2 位司机，准备最后一段夜车。</p></div></li>
+          <li><span class="t">23:30–00:00</span><div><p>到杭州，群里报平安；表内按 23:40，最晚不超过 00:00。</p></div></li>
         </ol>
-        <div class="supp"><strong>补充：</strong>1/3 是假期最后一天，越晚越堵；4 名司机按“白天每 2–2.5 小时、夜间每 1.5–2 小时”换人。如果 05:00 还没上高速，就已经压线，必须减少停靠、直接走。</div>
+        <div class="supp"><strong>补充：</strong>08:30 出发是 24:00 前到杭州的最晚稳妥方案，最晚 08:50 上高速；1/3 下午 16:00–21:00 是假期返程高峰，堵车就压缩服务区停留。最后两段 19:25–21:30、21:40–23:40 是夜间，4 名司机按夜间 1.5–2 小时换人；困了进服务区，不疲劳驾驶。</div>
       </div>
     </article>
 
@@ -910,7 +937,7 @@
             <div class="price">07:30 → 20:45</div>
             <ul>
               <li>蛇口 ↔ 上环，约 50 分钟</li>
-              <li>中环 → 太平山 → 天星小轮 → 尖沙咀 → 旺角</li>
+              <li>上环汇丰开户 → 太平山（可选）→ 天星小轮 → 尖沙咀 SASA → 旺角 2nd STREET</li>
               <li>20:45 回程船，21:35 到蛇口</li>
             </ul>
           </div>
@@ -921,7 +948,7 @@
           <li><span class="add">补充</span> 香港市内：港铁 + 步行最快；八达通每人一张或手机开通；天星小轮刷八达通或现金。</li>
           <li><span class="add">补充</span> 澳门市内：发财车免费但排队，短途坐公交/轻轨；普通黑的士多数只能坐 4 名乘客，5 人叫“电召PLUS”的 6–7 座特别士，详见下一节。</li>
           <li><span class="add">补充</span> 支付和网络：支付宝/微信在港澳大部分商户可用；现金按前面“钱和卡”分工带；手机开港澳漫游或买 eSIM，带充电宝。</li>
-          <li><span class="add">补充</span> 汇丰开户（第 2 篇小红书）：作者说人在香港、连本地 WiFi、存 1000 港币激活；汇丰官网称持港澳通行证可手机申请，但非香港身份证新开户有月费/余额要求，以银行审核为准。这次只有一天，不建议顺便办。<a class="sup" href="#ref-27">[27]</a></li>
+          <li><span class="add">补充</span> <strong>汇丰开户已排进 1/2 早上 09:00：</strong>上环分行（德辅道中 293–301 号粤海投资大厦地下 A 铺，周六 09:00–13:00），从港澳码头步行约 8–10 分钟；优先 HSBC HK App 开 HSBC One，带通行证、身份证、当天出入境记录 PDF、内地银行卡和能收短信的手机号。非香港身份证新开 HSBC One 需连续 3 个月平均全面理财总值达 HK$10,000，否则之后每月 HK$100；是账户留存要求，不是手续费。详细材料、费用和人数安排见前面“出发前 07”和“1/2 香港三件事”。<a class="sup" href="#ref-27">[27]</a><a class="sup" href="#ref-29">[29]</a></li>
         </ul>
       </div>
     </div>
@@ -983,6 +1010,7 @@
             <tr><td>招商蛇口邮轮母港<br>（微信公众号 / 小程序）</td><td>买蛇口 ↔ 氹仔、蛇口 ↔ 上环船票；查船班和停航通知</td><td>船票实名；开船前 1 小时开始入闸、前 10 分钟关闸；澳门线预售 30 天。<a class="sup" href="#ref-22">[22]</a><a class="sup" href="#ref-23">[23]</a></td></tr>
             <tr><td>旅客八达通<br>（Octopus）</td><td>香港地铁、巴士、天星小轮、便利店、餐厅</td><td>iPhone X 及以上 / Apple Watch 可直接开：HK$50 按金 + 最低储值 HK$100；可用非香港 Visa/Mastercard/银联或微信支付充值；其他安卓到港买实体卡。5 人各一张，不共用。<a class="sup" href="#ref-17">[17]</a></td></tr>
             <tr><td>MTR Mobile<br>（港铁官方）</td><td>查港铁路线、换乘、首末班车、票价</td><td>1/2 晚上回上环、错过 20:45 船改走“港岛线到金钟 → 东铁线到罗湖/落马洲”时必用；查东铁末班车，以及罗湖/福田口岸关闭时间。</td></tr>
+            <tr><td>HSBC HK<br>（香港汇丰）<br>+ 国家移民管理局小程序</td><td>1/2 早上开 HSBC One；生成当天的出入境记录 PDF</td><td>手机装好 HSBC HK App，带 NFC 才能读通行证；用国家移民管理局小程序/微信/支付宝下载“出入境记录”PDF，日期必须是申请当天；带通行证、内地身份证、绑定同手机号的内地银行卡、能收香港短信的手机号。<a class="sup" href="#ref-27">[27]</a></td></tr>
             <tr><td>Uber<br>（香港）</td><td>5 人打车：选 UberXL 最多 6 人，也可用 App 叫的士</td><td>出发前注册、绑卡；5 人别点普通车；晚上回码头留 15 分钟叫车余量。<a class="sup" href="#ref-21">[21]</a></td></tr>
             <tr><td>电召PLUS<br>（原澳门电召）</td><td>澳门 5 人一车叫特别士：普通最多 6 人、大型最多 7 人</td><td>电话 +853 2881 2345 / 8893 9999；氹仔码头的士站上车有 MOP 8 附加费；按表收费。<a class="sup" href="#ref-18">[18]</a><a class="sup" href="#ref-24">[24]</a></td></tr>
             <tr><td>巴士报站<br>（澳门）</td><td>澳门公交实时到站、线路查询</td><td>微信小程序也有；备选“澳门出行”App；公交每程 MOP 6，现金不找零。<a class="sup" href="#ref-19">[19]</a><a class="sup" href="#ref-20">[20]</a></td></tr>
@@ -993,7 +1021,7 @@
         </table>
       </div>
       <div class="soft" style="margin-top:12px;font-size:13.5px;line-height:1.7">
-        <strong>出发前 1 天统一检查：</strong>5 人手机都登录好微信/支付宝、开好流量包、装好“旅客八达通”；把 5 人拉一个“港澳小分队”微信群并开启位置共享；约定走散集合点：蛇口邮轮中心出发大厅、香港上环港澳码头、澳门氹仔码头、大三巴牌坊。
+        <strong>出发前 1 天统一检查：</strong>5 人手机都登录好微信/支付宝、开好流量包、装好“旅客八达通”；要开汇丰的人装好 HSBC HK App、确认手机 NFC 可用、上环分行已预约、1/2 当天再下载出入境记录 PDF；把 5 人拉一个“港澳小分队”微信群并开启位置共享；约定走散集合点：蛇口邮轮中心出发大厅、香港上环港澳码头、澳门氹仔码头、大三巴牌坊。
       </div>
     </div>
   </section>
@@ -1009,7 +1037,7 @@
       <div class="stay-card">
         <div class="ico">🏨</div>
         <h4>深圳蛇口 · 连住 3 晚 <span class="adj">调整</span></h4>
-        <p>12/31 晚、1/1 晚、1/2 晚都在同一家酒店；1/3 04:10 退房。建议选蛇口/南山靠海、离蛇口邮轮中心 10–15 分钟车程的酒店。</p>
+        <p>12/31 晚、1/1 晚、1/2 晚都在同一家酒店；1/3 08:15 退房、08:30 出发。建议选蛇口/南山靠海、离蛇口邮轮中心 10–15 分钟车程的酒店。</p>
       </div>
       <div class="stay-card">
         <div class="ico">🔑</div>
@@ -1036,7 +1064,7 @@
         <li>出发时杭州 12/31 约 1–13°C、有小雨；深圳/港澳 9–22°C；1/3 回到杭州约 -2–7°C。洋葱式穿衣：薄打底 + 卫衣 + 薄羽绒或冲锋衣，热了能脱。</li>
         <li><span class="add">补充</span> 带 2 把伞：1/2、1/3 都可能有一两阵微雨，5 个人至少 2 把折叠伞。</li>
         <li><span class="add">补充</span> 船上空调冷、海风大，给老人/小孩多带一件薄外套；晕船的人上船前 30 分钟吃晕船药。</li>
-        <li><span class="add">补充</span> 1/3 清晨返程车里冷，出发前把外套放车里，不要塞后备箱。<a class="sup" href="#ref-5">[5]</a><a class="sup" href="#ref-6">[6]</a></li>
+        <li><span class="add">补充</span> 1/3 晚上返程车里冷，出发前把外套放车里，不要塞后备箱。<a class="sup" href="#ref-5">[5]</a><a class="sup" href="#ref-6">[6]</a></li>
       </ul>
       <div class="soft" style="margin-top:12px;font-size:13.5px;line-height:1.7">
         <strong>小药包和体力 <span class="add">补充</span>：</strong>晕船药（上船前 30 分钟吃）、肠胃药、创可贴、止痛药、个人常用药；1/1 澳门和 1/2 香港都接近 2 万步，穿软底鞋，晚上回酒店泡脚拉伸。带老人/小孩的话，把每个景点缩短 20–30 分钟，不硬赶。
@@ -1066,6 +1094,7 @@
           <div class="bl"><i style="background:var(--blue)"></i><span><b>餐饮 + 市内交通 + 门票</b> 3 天</span><b>¥3,800–5,500</b><span class="pct">30.9%</span></div>
           <div class="budget-total"><span>合计（不含购物）· 人均约 ¥2,600–3,400</span><b>¥13,100–17,000</b></div>
           <p class="small muted" style="margin:6px 0 0"><span class="adj">调整</span> 比原 6 晚版少住 3 晚港澳酒店，但多了香港往返船票；元旦船票和酒店越早订越便宜。5 人港澳流量包约 ¥145–330，可在零用里预留。</p>
+          <p class="small muted" style="margin:6px 0 0"><span class="add">补充</span> 汇丰开户：2026-01-01 起非香港身份证新开 HSBC One，若想豁免每月 HK$100 低额结存服务费，需保持连续 3 个月平均全面理财总值约 HK$10,000；这是账户余额/理财总值，不是手续费，会占用资金，<strong>不计入上面的旅行预算</strong>。5 人都办且每人都想豁免，约需占用 HK$50,000（约 ¥4.5 万），开户前先算好。SASA、2nd STREET 购物也另算。</p>
         </div>
       </div>
     </div>
@@ -1081,24 +1110,26 @@
     <div class="card">
       <div class="check-toolbar no-print">
         <div class="progress" aria-hidden="true"><i id="checkBar"></i></div>
-        <span class="check-count" id="checkCount">0 / 12</span>
+        <span class="check-count" id="checkCount">0 / 14</span>
       </div>
       <div class="check-grid">
         <label class="check"><input type="checkbox" data-key="c1"><span class="check-text"><b>证件</b>：港澳通行证含香港 1 次、澳门 1 次签注；逐人检查通行证和签注在有效期内，并按澳门要求有效期超过拟逗留期加 90 天；身份证；儿童也带自己的通行证。</span></label>
         <label class="check"><input type="checkbox" data-key="c2"><span class="check-text"><b>预订</b>：深圳蛇口酒店 12/31 晚起连住 3 晚（备注凌晨 4–5 点到店留房）；1/1 澳门往返船票（10:30 去 / 21:00 回）；1/2 香港往返船票（07:30 去 / 20:45 回）；太平山缆车票（如坐缆车，也可坐 15 路巴士）。</span></label>
         <label class="check"><input type="checkbox" data-key="c3"><span class="check-text"><b>车辆</b>：行驶证、驾驶证、交强险/商业险保单、年检页；满载胎压、备胎、三角牌、反光背心、玻璃水、灯光；出发前加满油/充满电，ETC 余额充足；记下道路救援电话。</span></label>
-        <label class="check"><input type="checkbox" data-key="c4"><span class="check-text"><b>司机分工</b>：4 人排好轮换表并打印签字；白天每 2–2.5 小时换人，<strong>23:00–05:00 每 1.5–2 小时换人</strong>；副驾不睡，负责看导航和陪聊。</span></label>
+        <label class="check"><input type="checkbox" data-key="c4"><span class="check-text"><b>司机分工</b>：4 人排好轮换表并打印签字；白天每 2–2.5 小时换人，<strong>去程 23:00–05:00、返程 19:00 后每 1.5–2 小时换人</strong>；副驾不睡，负责看导航和陪聊。</span></label>
         <label class="check"><input type="checkbox" data-key="c5"><span class="check-text"><b>船票与时间</b>：提前 60 分钟到码头（开船前 10 分钟关闸）；实名票带通行证；1/2 晚上 20:45 的船，19:45 前到。</span></label>
         <label class="check"><input type="checkbox" data-key="c6"><span class="check-text"><span class="add">补充</span> <b>充电宝 + 英标转换插头</b>：港澳插座是英标，一日游也要给手机/相机补电。</span></label>
-        <label class="check"><input type="checkbox" data-key="c7"><span class="check-text"><span class="add">补充</span> <b>1/2 晚上买好 1/3 早餐、水、零食</b>；1/3 04:10 退房，04:30 准时上高速。</span></label>
+        <label class="check"><input type="checkbox" data-key="c7"><span class="check-text"><span class="add">补充</span> <b>1/2 晚上买好 1/3 早餐、水、零食</b>；1/3 08:15 退房，08:30 准时上高速（最晚 08:50），预计 23:30–00:00 到杭州。</span></label>
         <label class="check"><input type="checkbox" data-key="c8"><span class="check-text"><span class="add">补充</span> <b>法规和保险</b>：电子烟别带；澳门赌场 21 岁以下不能进；5 人买覆盖港澳的短期旅游险。</span></label>
         <label class="check"><input type="checkbox" data-key="c9"><span class="check-text"><span class="add">补充</span> <b>证件丢失</b>：港澳紧急电话 999；通行证丢失就近报警并联系出入境部门；12308 备用。</span></label>
         <label class="check"><input type="checkbox" data-key="c10"><span class="check-text"><span class="add">补充</span> <b>现金和卡</b>：2 人分带 500–800 元港币 + 200–300 元澳门币零钱；2 张不同银行 Visa/Mastercard + 1 张银联；确认已开境外交易。</span></label>
         <label class="check"><input type="checkbox" data-key="c11"><span class="check-text"><span class="add">补充</span> <b>小药包</b>：晕船药、肠胃药、创可贴、止痛药、个人常用药；软底鞋，1/1、1/2 各约 2 万步。</span></label>
-        <label class="check"><input type="checkbox" data-key="c12"><span class="check-text"><span class="add">补充</span> <b>电话确认</b>：酒店凌晨 4–5 点留房、24 小时前台、停车 24 小时进出及 4 天封顶收费；船票已出票。</span></label>
+        <label class="check"><input type="checkbox" data-key="c12"><span class="check-text"><span class="add">补充</span> <b>电话确认</b>：酒店凌晨 4–5 点留房、24 小时前台、停车 24 小时进出及 4 天封顶收费；船票已出票；汇丰上环分行已预约。</span></label>
+        <label class="check"><input type="checkbox" data-key="c13"><span class="check-text"><span class="add">补充</span> <b>汇丰开户</b>：先定几个人办；每人带港澳通行证、内地身份证、1/2 当天出入境记录 PDF、能收香港短信的内地手机号（开漫游）、绑定同手机号的内地银行卡；手机装好 HSBC HK App、带 NFC；提前预约上环分行 09:00。想豁免月费需保持约 HK$10,000 的平均全面理财总值，别把这笔钱算进旅行消费。</span></label>
+        <label class="check"><input type="checkbox" data-key="c14"><span class="check-text"><span class="add">补充</span> <b>SASA / 2nd STREET</b>：各自列购物清单、设预算上限；SASA 星光行店 10:00–22:30，2nd STREET MOKO 店 11:00–22:00；二手包现场验货，问清退换；19:45 前必须回到上环码头。</span></label>
       </div>
       <div class="soft" style="margin-top:12px;font-size:13.5px;line-height:1.7">
-        <strong>关于汇丰开户（第 2 篇小红书）：</strong>笔记作者说人在香港、连本地 WiFi、存 1000 港币可激活手机开户。汇丰官网显示，持港澳通行证且身处指定地区可经 HSBC HK App 申请；但 2026 年 1 月 1 日起，非香港身份证新开 HSBC One 每月收 HK$100 月费，除非连续 3 个月全面理财总值达 HK$10,000（以银行审核为准）。这次只有一天，不建议顺便办。<a class="sup" href="#ref-27">[27]</a>
+        <strong>关于汇丰开户：</strong>已从“不建议顺便办”改为 <strong>1/2 早上 09:00 上环分行办理</strong>。汇丰官网显示，18–75 岁、持港澳通行证、身处香港且未持有汇丰理财/投资账户或信用卡，可用 HSBC HK App 申请 HSBC One；但 2026 年 1 月 1 日起，非香港身份证新开户需连续 3 个月平均全面理财总值达 HK$10,000，否则之后每月收 HK$100 低额结存服务费；指定新客户首 6 个月转账/提现限额较低。实体卡一般开户后 4–6 个工作日寄出，当场通常拿不到；以银行当日审核为准。<a class="sup" href="#ref-27">[27]</a><a class="sup" href="#ref-29">[29]</a><a class="sup" href="#ref-30">[30]</a>
       </div>
     </div>
 
@@ -1117,13 +1148,13 @@
             <tr><td>23:50–01:50</td><td>__________</td><td>____________</td><td>瑞金/会昌 → 梅州/惠州段（夜间换人，短休 10 分钟）</td></tr>
             <tr><td>02:00–04:00</td><td>__________</td><td>____________</td><td>梅州/惠州段 → 惠州/深圳段（夜间换人，短休 10 分钟）</td></tr>
             <tr><td>04:10–04:45</td><td>__________</td><td>____________</td><td>惠州/深圳段 → 深圳蛇口酒店（预计 04:45–05:00 到）</td></tr>
-            <tr><td colspan="4"><strong>返程 1/3（6 段；每段 ≤2.5 小时）</strong></td></tr>
-            <tr><td>04:30–07:00</td><td>__________</td><td>____________</td><td>深圳蛇口 → 惠州/河源（早餐 15 分钟）</td></tr>
-            <tr><td>07:15–09:45</td><td>__________</td><td>____________</td><td>惠州/河源 → 瑞金/会昌（加油 10 分钟）</td></tr>
-            <tr><td>09:55–12:25</td><td>__________</td><td>____________</td><td>瑞金/会昌 → 鹰潭/抚州（午饭 20 分钟）</td></tr>
-            <tr><td>12:45–15:05</td><td>__________</td><td>____________</td><td>鹰潭/抚州 → 上饶/衢州（短休 10 分钟）</td></tr>
-            <tr><td>15:15–17:20</td><td>__________</td><td>____________</td><td>上饶/衢州 → 金华/杭州段（短休 10 分钟）</td></tr>
-            <tr><td>17:30–19:30</td><td>__________</td><td>____________</td><td>金华/杭州段 → 杭州（预计 18:30–19:30 到）</td></tr>
+            <tr><td colspan="4"><strong>返程 1/3（6 段；每段 ≤2.5 小时，19:25 后按夜间轮换）</strong></td></tr>
+            <tr><td>08:30–11:00</td><td>__________</td><td>____________</td><td>深圳蛇口 → 惠州/河源（短休 15 分钟）</td></tr>
+            <tr><td>11:15–13:45</td><td>__________</td><td>____________</td><td>惠州/河源 → 瑞金/会昌（午饭 + 加油 20 分钟）</td></tr>
+            <tr><td>14:05–16:35</td><td>__________</td><td>____________</td><td>瑞金/会昌 → 鹰潭/抚州（短休 10 分钟）</td></tr>
+            <tr><td>16:45–19:05</td><td>__________</td><td>____________</td><td>鹰潭/抚州 → 上饶/衢州（晚饭 20 分钟）</td></tr>
+            <tr><td>19:25–21:30</td><td>__________</td><td>____________</td><td>上饶/衢州 → 金华/杭州段（短休 10 分钟，夜间换人）</td></tr>
+            <tr><td>21:40–23:40</td><td>__________</td><td>____________</td><td>金华/杭州段 → 杭州（预计 23:30–00:00 到）</td></tr>
           </tbody>
         </table>
       </div>
@@ -1142,13 +1173,13 @@
   <section id="final">
     <div class="final">
       <span class="tag">一句话建议</span>
-      <h2>1/3 20:00 前必须到杭州，所以：深圳蛇口连住 3 晚，澳门、香港各一日往返，1/3 04:30 准时返程。</h2>
-      <p>这是硬截止下的极限版：4 名司机轮换夜车，12/31 14:00 出发，1/1 凌晨 4–5 点到深圳；不订港澳酒店，行李不用搬来搬去。</p>
+      <h2>1/3 24:00 前必须到杭州，所以：深圳蛇口连住 3 晚，澳门、香港各一日往返，1/3 08:30 返程。</h2>
+      <p>这是硬截止下的极限版：4 名司机轮换夜车，12/31 14:00 出发，1/1 凌晨 4–5 点到深圳；不订港澳酒店，行李不用搬来搬去。1/2 还要去上环办汇丰开户，并顺路去尖沙咀 SASA 和旺角 2nd STREET。</p>
       <ul>
         <li>12/31 14:00 夜车去深圳，4 司机轮换：白天 2–2.5h，夜间 23:00–05:00 每 1.5–2h</li>
         <li>1/1 澳门一日：10:30 去，21:00 回</li>
-        <li>1/2 香港一日：07:30 去，20:45 回</li>
-        <li>1/3 04:30 出发，18:30–19:30 到杭州</li>
+        <li>1/2 香港一日：07:30 去，20:45 回；09:00 汇丰开户 + SASA + 2nd STREET</li>
+        <li>1/3 08:30 出发，预计 23:30–00:00 到杭州（最晚 24:00）</li>
       </ul>
       <div class="to-confirm">提醒：这个方案对睡眠和体力要求高。如果 4 名司机里有人不能开夜车，建议砍掉一个目的地或改高铁/飞机；先确认 5 人签注都齐、司机分工定好，再订不可退的票。</div>
     </div>
@@ -1191,9 +1222,13 @@
         <li id="ref-26">澳门特别行政区政府：出入境常见问题（旅行证件有效期须超过拟逗留期 90 天） <a href="https://www.gov.mo/zh-hant/services/ps-1474/ps-1474b/" target="_blank" rel="noopener">https://www.gov.mo/zh-hant/services/ps-1474/ps-1474b/</a></li>
         <li id="ref-27">香港汇丰：网上开银行户口（手机开户要求；非香港身份证新开户月费/理财总值说明） <a href="https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/account-opening/" target="_blank" rel="noopener">https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/account-opening/</a></li>
         <li id="ref-28">招商邮轮：航班票价（深圳蛇口—香港上环普通舱成人 ¥120） <a href="https://www.cmskchp.com/ticketPrice" target="_blank" rel="noopener">https://www.cmskchp.com/ticketPrice</a></li>
+        <li id="ref-29">香港汇丰：上环分行（德辅道中 293–301 号粤海投资大厦地下 A 铺；周六 09:00–13:00，周日休息） <a href="https://www.hsbc.com.hk/zh-cn/branch-list/shang-huan-fen-xing/" target="_blank" rel="noopener">https://www.hsbc.com.hk/zh-cn/branch-list/shang-huan-fen-xing/</a></li>
+        <li id="ref-30">香港汇丰：汇丰 One 综合理财账户（2026-01-01 起非香港身份证新开户的全面理财总值要求） <a href="https://www.hsbc.com.hk/zh-cn/accounts/products/one/" target="_blank" rel="noopener">https://www.hsbc.com.hk/zh-cn/accounts/products/one/</a></li>
+        <li id="ref-31">香港莎莎：尖沙咀星光行店（梳士巴利道 3 号星光行地下 G03-04 及 G15 铺；10:00–22:30） <a href="https://www.sasa.com.hk/Shop/StoreDetail/17/771" target="_blank" rel="noopener">https://www.sasa.com.hk/Shop/StoreDetail/17/771</a></li>
+        <li id="ref-32">MOKO 新世纪广场：2nd STREET（MTR/F M09；11:00–22:00） <a href="https://www.moko.com.hk/shoppings/2nd-street/" target="_blank" rel="noopener">https://www.moko.com.hk/shoppings/2nd-street/</a></li>
       </ol>
     </div>
-    <footer class="bottom">2026.12.31 至 2027.01.03 · 杭州出发 · 5 人自驾 · 深圳 / 香港 / 澳门 · 1/3 20:00 前回杭州</footer>
+    <footer class="bottom">2026.12.31 至 2027.01.03 · 杭州出发 · 5 人自驾 · 深圳 / 香港 / 澳门 · 1/3 24:00 前回杭州</footer>
   </section>
 
 </main>
